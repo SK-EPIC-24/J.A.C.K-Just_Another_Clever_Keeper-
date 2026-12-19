@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JACK Backend Console</title>
+  <style>
+    body{margin:0;background:#f4f7f8;color:#16252d;font-family:Segoe UI,Arial,sans-serif}.wrap{max-width:1000px;margin:0 auto;padding:48px 24px}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d9e2e5;padding-bottom:24px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px}.mark{background:#167d69;color:white;font-weight:800;font-size:24px;width:42px;height:42px;border-radius:8px;display:grid;place-items:center}.brand b{display:block;font-size:22px}.brand small{color:#6a7e86}.back{background:#167d69;color:white;text-decoration:none;padding:11px 15px;border-radius:6px;font-weight:600}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid #d9e2e5;border-radius:8px;padding:20px}.card h2{font-size:15px;margin-top:0}.card p,.card li{color:#60747d;font-size:13px;line-height:1.7}.api{margin-top:20px}.api a{display:block;color:#167d69;text-decoration:none;border-top:1px solid #e5ecee;padding:12px 0;font-family:Consolas,monospace;font-size:13px}@media(max-width:700px){.top{display:block}.back{display:inline-block;margin-top:18px}.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top"><div class="brand"><div class="mark">J</div><div><b>JACK Backend</b><small>Django server template</small></div></div><a class="back" href="http://127.0.0.1:5173/">Return to frontend</a></header>
+    <section class="grid">
+      <article class="card"><h2>Backend status</h2><p>Django is serving this template successfully.</p><p>Database: SQLite<br>Decision engine: Rule-based<br>Cloud: Locally simulated</p></article>
+      <article class="card"><h2>Server responsibilities</h2><ul><li>Store file metadata</li><li>Run JACK decisions</li><li>Record access and cache logs</li><li>Process uploaded data</li></ul></article>
+      <article class="card"><h2>Architecture</h2><p>React frontend → Django API → SQLite and physical storage.</p><p>This page is rendered by Django, not React.</p></article>
+    </section>
+    <section class="card api"><h2>Backend API resources</h2><a href="/api/">Open browsable API</a><a href="/api/files/">View files endpoint</a><a href="/api/metrics/">View metrics endpoint</a><a href="/api/monitoring/">View monitoring endpoint</a></section>
+  </main>
+</body>
+</html>
