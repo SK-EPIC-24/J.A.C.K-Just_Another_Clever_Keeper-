@@ -1,5 +1,5 @@
 # JACK — Just Another Clever Keeper
-
+Check it out :- j-a-c-k-just-another-clever-keeper.vercel.app
 JACK is a local, research-aligned intelligent data-management system. It evaluates file size, access frequency, processing requirements, network conditions, sensitivity, and local resources before deciding where data should live and how it should be processed.
 
 > Not everything belongs locally. Not everything belongs in the cloud. JACK decides.
