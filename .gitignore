@@ -13,3 +13,7 @@ storage/processing/*
 .vscode/
 .idea/
 *.log
+!storage/cache/.gitkeep
+!storage/cloud_storage/.gitkeep
+!storage/local_storage/.gitkeep
+!storage/processing/.gitkeep
